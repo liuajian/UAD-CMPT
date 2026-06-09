@@ -58,7 +58,7 @@ TPAMI2026_CMPT_paper/
 |   |-- evaluator.py            # FAS metrics
 |   |-- loss.py
 |   `-- utils_FAS.py
-`-- Dassl/                      # Local Dassl.pytorch copy
+`-- Dassl.pytorch/              # Local Dassl.pytorch copy
 ```
 
 ---
@@ -86,7 +86,8 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
 This repository already includes a local `Dassl/` directory. You can either install it in develop mode:
 
 ```bash
-cd Dassl
+git clone https://github.com/KaiyangZhou/Dassl.pytorch.git
+cd Dassl.pytorch/
 pip install -r requirements.txt
 python setup.py develop
 cd ..
